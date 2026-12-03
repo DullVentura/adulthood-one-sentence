@@ -6,9 +6,9 @@
 
 One-sentence product review of adulthood, written for make.fun's "Adulthood, Reviewed in One Sentence" bounty: witty, painfully honest, and true for almost everyone.
 
-> One star: the free trial ended at eighteen, and now every month charges me rent, bills, and a bad back I never signed up for.
+> One star: the free trial ended at eighteen, and the paid plan is bills, laundry, and a back that hurts from sleeping wrong.
 
-25 words, 125 characters, one line — the free trial of childhood ends at eighteen, and adulthood bills you monthly for rent, bills, and a bad back.
+23 words, 123 characters, one line — the free trial of childhood ends at eighteen, and the paid plan is just bills, laundry, and a back that hurts from sleeping wrong.
 
 ## Run it
 
