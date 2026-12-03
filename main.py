@@ -9,8 +9,8 @@ at 25 words on a single line.
 import os
 
 LINE = (
-    "One star: the free trial ended at eighteen, and now every month "
-    "charges me rent, bills, and a bad back I never signed up for."
+    "One star: the free trial ended at eighteen, and the paid plan is "
+    "bills, laundry, and a back that hurts from sleeping wrong."
 )
 
 
