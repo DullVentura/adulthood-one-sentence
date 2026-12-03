@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "One star: the free trial ended at eighteen, and now every month "
-    "charges me rent, bills, and a backache I never signed up for."
+    "charges me rent, bills, and a bad back I never signed up for."
 )
 
 
